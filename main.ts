@@ -6,3 +6,4 @@ const botDir = process.env.MAKEFUN_BOT_DIR ?? ".";
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
 copyFileSync(join(botDir, "POSTS.json"), join(outDir, "POSTS.json"));
+console.log("POSTS.json copied to", outDir);
